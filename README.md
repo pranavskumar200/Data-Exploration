@@ -1,1 +1,12 @@
 # Data-Exploration
+ Total Price =SUM(D2:D35)
+ Total  Products =COUNTA(B2:B35)
+ Average Price =AVERAGE(D2:D35)
+ Minimum =MIN(D2:D35)   
+ Maximum =MAX(D2:D35)
+ SumIF =SUMIF(F2:F35,"Electronics",D2:D35)
+ CountIF =COUNTIF(D2:D35,"<100")
+ Price Range =IF(D2>=500,"High Price","Standerd Price")
+ Day =LEFT(A2,2)
+ Country Code =RIGHT(A2,2)
+ Month =MID(A2,4,3)
